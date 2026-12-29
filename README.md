@@ -24,7 +24,11 @@ Add `--date-basis approved`, `--memo-authority binding` or `--with-edit` to try 
 
 ## Interface
 
-The interface is optional. It needs Streamlit, and once installed it runs offline:
+The interface is optional. It needs Streamlit, and once installed it runs offline.
+
+On Windows, double-click `run.bat`. It installs the requirements into a local `.venv` folder the first time, then opens the interface in your browser. Python 3.10 or later must already be installed.
+
+On any system, you can run the steps yourself:
 
 ```bash
 pip install -r requirements-ui.txt
