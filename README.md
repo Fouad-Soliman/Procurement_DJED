@@ -95,7 +95,7 @@ flowchart TD
 
 Each record keeps the request history, every combination tried, the clauses quoted word for word, and the reason each other rule was rejected. The output file also holds a hash of every input file. This lets a reviewer challenge a decision later.
 
-[docs/DESIGN.md](docs/DESIGN.md) lists the choices made and describes the data.
+[docs/DESIGN.md](docs/DESIGN.md) describes the approach and the data.
 
 ![How the data files connect](docs/images/data-files.png)
 
@@ -126,6 +126,30 @@ flowchart LR
 ```
 
 </details>
+
+## Decisions and assumptions
+
+**Decisions**
+
+| Decision | Why |
+|---|---|
+| Try every combination of date and memo authority | The team has not settled either question, so picking one would be a guess |
+| Compare the routes, not the clauses | Different clauses can give the same route, and then nobody has anything to settle (PR-011) |
+| Use plain rules and no language model | The same input always gives the same result, offline |
+| Keep an exact quote with every rule, and stop if it no longer matches | A decision never rests on text that has changed |
+| Make the policy edit a new dated revision | Earlier decisions stay as they were |
+| Keep every combination and each rejected rule in the record | A reviewer can challenge the decision later |
+
+**Assumptions**
+
+- One date basis applies to all documents, including the exception and the memo.
+- The route uses the latest value of the request. The date basis only selects the rules.
+- With no amendment, the amendment date is the submission date.
+- With no approval yet, the approval date is `as_of`, 31 March 2026.
+- If the value rises after approval, clause 5.2 makes it a new request submitted on that date. It has no approval yet, so its approval date is `as_of`.
+- "With immediate effect" in the memo means its issue date.
+- If the memo is binding, it also applies to clause 2.2 of Revision 3. The memo names the clause but not a revision.
+- An exception or memo replaces only the section or clause it names. Information Security review still applies.
 
 ## Where it declines to decide
 
@@ -173,9 +197,12 @@ The first version is kept in the code as `conclude_by_rules`, and its results ar
 
 ## Use of AI
 
-The code, data and documents were drafted with an AI assistant.
+The code, data and documents were drafted with an AI assistant. One of its suggestions was checked against the outputs and corrected:
 
-**TODO before submitting:** describe one AI suggestion you checked yourself, what you observed, and what you kept or corrected.
+- **Suggestion:** report a dispute whenever the combinations rely on different clauses.
+- **Check:** compare the result with the routes themselves, in `outputs/first_version.json` and `outputs/baseline.json`.
+- **Observed:** PR-011 was disputed with no question to settle. Revision 1 and Revision 2 both send it to the Line Manager and Department Head.
+- **Corrected:** the engine now compares routes. **Kept:** both clauses are still cited, and the first version stays in the code so the difference can be reproduced.
 
 ## Limits
 

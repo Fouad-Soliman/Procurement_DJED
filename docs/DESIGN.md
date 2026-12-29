@@ -85,14 +85,7 @@ At baseline, 17 are decided, 6 are disputed and 1 has insufficient information.
 
 ## Choices made
 
-- One date basis applies to all documents, including the exception and the memo.
-- The route uses the latest value of the request. The date basis only selects the rules.
-- With no amendment, the amendment date is the submission date.
-- With no approval yet, the approval date is `as_of`, 31 March 2026.
-- If the value rises after approval, clause 5.2 makes it a new request submitted on that date. It has no approval yet, so its approval date is `as_of`.
-- "With immediate effect" in the memo means its issue date.
-- If the memo is binding, it also applies to clause 2.2 of Revision 3. The memo names the clause but not a revision.
-- An exception or memo replaces only the section or clause it names. Information Security review still applies.
+The [README](../README.md#decisions-and-assumptions) lists every decision and assumption.
 
 ## Decision record
 
