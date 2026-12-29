@@ -22,7 +22,28 @@ python3 review.py --request PR-015
 
 Add `--date-basis approved`, `--memo-authority binding` or `--with-edit` to try other choices.
 
-Run the tests:
+## Interface
+
+The interface is optional. It needs Streamlit, and once installed it runs offline:
+
+```bash
+pip install -r requirements-ui.txt
+```
+
+```bash
+streamlit run app.py
+```
+
+- **Requests:** each decision with its citations, timeline, every reading, rules not used and a record to download. The sidebar shows what happens if the team settles a question.
+- **Comparisons:** the policy edit, the deciding date, the memo's authority and the first version.
+- **Try a request:** enter your own values and dates.
+- **Documents:** the full text of each source.
+
+Add `?request=PR-011` to the address to open one request directly.
+
+## Checks
+
+Run the tests. The interface tests are skipped if Streamlit is not installed:
 
 ```bash
 python3 -m unittest

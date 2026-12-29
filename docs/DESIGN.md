@@ -110,5 +110,6 @@ To let a reviewer challenge a decision later, each output holds:
 |---|---|
 | `engine.py` | Loads the inputs and decides requests |
 | `review.py` | Runs the scenarios and writes `outputs/` |
+| `app.py` | Optional Streamlit interface. It displays decisions from `engine.py` and makes none itself |
 | `validate_data.py` | Checks the data and labels |
 | `tests/` | Compares the engine with the labels and tests the cases it declines |
