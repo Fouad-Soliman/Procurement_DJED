@@ -1,0 +1,43 @@
+[
+  {
+    "doc_id": "POL-PROC-r1",
+    "file": "documents/POL-PROC-r1.md",
+    "kind": "policy",
+    "issued": "2024-12-10",
+    "effective_from": "2025-01-01",
+    "effective_to": null,
+    "replaces": null,
+    "authority": "established"
+  },
+  {
+    "doc_id": "POL-PROC-r2",
+    "file": "documents/POL-PROC-r2.md",
+    "kind": "policy",
+    "issued": "2025-06-15",
+    "effective_from": "2025-07-01",
+    "effective_to": null,
+    "replaces": "POL-PROC-r1",
+    "authority": "established"
+  },
+  {
+    "doc_id": "LEX-ALX-01",
+    "file": "documents/LEX-ALX-01.md",
+    "kind": "local_exception",
+    "issued": "2025-03-01",
+    "effective_from": "2025-03-10",
+    "effective_to": "2025-12-31",
+    "replaces": null,
+    "authority": "established"
+  },
+  {
+    "doc_id": "MEM-2025-09",
+    "file": "documents/MEM-2025-09.md",
+    "kind": "memo",
+    "issued": "2025-09-10",
+    "effective_from": "2025-09-10",
+    "effective_to": null,
+    "replaces": null,
+    "authority": "unsettled",
+    "note": "The memo gives no effective date. 'With immediate effect' is read as the issue date. It has no named signatory and is not a numbered revision."
+  }
+]
