@@ -185,7 +185,7 @@ def open_questions(readings):
     return found
 
 
-def review(data, request, date_basis="unsettled", memo_authority="unsettled"):
+def review(data, request, date_basis="unsettled", memo_authority="unsettled", conclude=None):
     """Review one request and return a record a person can challenge later."""
     as_of = data["settings"]["as_of"]
     bases = DATE_BASES if date_basis == "unsettled" else (date_basis,)
@@ -202,7 +202,7 @@ def review(data, request, date_basis="unsettled", memo_authority="unsettled"):
             for memo in memos:
                 result = read_rules(data, facts, dates[basis], memo)
                 readings.append({"date_basis": basis, "date": dates[basis], "memo_authority": memo, **result})
-        status, unsettled = conclude(readings)
+        status, unsettled = (conclude or conclude_by_route)(readings)
     except Declined as reason:
         status, unsettled, readings = "insufficient_information", [str(reason)], []
 
@@ -221,8 +221,14 @@ def review(data, request, date_basis="unsettled", memo_authority="unsettled"):
     }
 
 
-def conclude(readings):
-    """First version: a dispute whenever the readings rely on different rules."""
+def conclude_by_rules(readings):
+    """First version, kept for comparison: a dispute whenever readings rely on different rules."""
     if len({tuple(r["rules_used"]) for r in readings}) == 1:
         return "decided", []
     return "disputed", open_questions(readings)
+
+
+def conclude_by_route(readings):
+    """Current version: a dispute only when the readings give different routes."""
+    unsettled = open_questions(readings)
+    return ("disputed", unsettled) if unsettled else ("decided", [])

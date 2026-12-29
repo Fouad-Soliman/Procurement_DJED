@@ -1,0 +1,3884 @@
+{
+  "settings": {
+    "as_of": "2026-03-31",
+    "date_basis": "unsettled",
+    "memo_authority": "unsettled",
+    "policy_edit_applied": true
+  },
+  "input_hashes": {
+    "documents.json": "b29e0fe4de0dcf08bd1580190384087eb6fce615d91abae2c7ed3c99ae5f7c6d",
+    "rules.json": "3dda6808c65105fb07a00bed0ffe427d673d6c0bb0c3c5f2ba59fa73422a0095",
+    "edits/r3-edit.json": "3945b313649ca434eab20137dfb478b080a1bd65204a572e5173e8045d13bb58",
+    "documents/POL-PROC-r1.md": "a195a4e65b87b1ef22658b0ac5fc672d4cf0dd85f9f741a82abd1c7386af9110",
+    "documents/POL-PROC-r2.md": "b94e625c7ee4cf6b0ab9742c19961d3cdbe5d55d3d4585d01884ce65c6977737",
+    "documents/LEX-ALX-01.md": "d7d115fd2dd2dffce065f39352318a360d89316afe5d502998a5e7820bb319c9",
+    "documents/MEM-2025-09.md": "32bd68b83fa7510f836c56bb8251115c4725ac1f5a1c6e2d64b1300958fb74f1",
+    "edits/POL-PROC-r3.md": "24f42c8a8f90c83fd4b6c25c62e3e5ca7dda960986def50344a311b6ecd8fdbc",
+    "requests.json": "6c6d8949289118507aed00753da1361687fd2cc56ca3193ead8f2b4c5f22e2d7",
+    "settings.json": "db7e2744427b717b7b5c50ba79d58aeafad6306b0fbb324919148755db94b7e7"
+  },
+  "decisions": [
+    {
+      "request_id": "PR-001",
+      "title": "Printer paper and toner",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-03-04",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-03-04",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-03-04",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-03-04",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-03-06",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-03-06",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 18,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 18,000 is not above 250,000",
+            "LEX-ALX-01:2": "not in force until 2025-03-10",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-001",
+        "title": "Printer paper and toner",
+        "site": "Cairo Head Office",
+        "category": "office_supplies",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-03-04",
+            "amount": 18000
+          },
+          {
+            "type": "approved",
+            "date": "2025-03-06"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-002",
+      "title": "Forklift safety training",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-04-07",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-04-07",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-04-07",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-04-07",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-04-10",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-04-10",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 50,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 50,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-002",
+        "title": "Forklift safety training",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-04-07",
+            "amount": 50000
+          },
+          {
+            "type": "approved",
+            "date": "2025-04-10"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-003",
+      "title": "Meeting room furniture",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.2",
+          "quote": "Requests above EGP 50,000 and up to and including EGP 250,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-05-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-05-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-05-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-05-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-05-12",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-05-12",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 135,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 135,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"office_supplies\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-003",
+        "title": "Meeting room furniture",
+        "site": "Cairo Head Office",
+        "category": "office_supplies",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-05-05",
+            "amount": 135000
+          },
+          {
+            "type": "approved",
+            "date": "2025-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-004",
+      "title": "Warehouse racking installation",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director",
+        "Chief Financial Officer"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.4",
+          "quote": "Requests above EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director, then the Chief Financial Officer."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-09-02",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-09-02",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-09-02",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-09-02",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-09-15",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "value 620,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-09-15",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director",
+            "Chief Financial Officer"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.4"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+            "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+            "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+            "LEX-ALX-01:2": "value 620,000 is above 100,000",
+            "MEM-2025-09:2": "value 620,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-004",
+        "title": "Warehouse racking installation",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-09-02",
+            "amount": 620000
+          },
+          {
+            "type": "approved",
+            "date": "2025-09-15"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-005",
+      "title": "Diagram tool licences",
+      "status": "decided",
+      "route": [
+        "Information Security",
+        "Line Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.1",
+          "quote": "Requests up to and including EGP 30,000 are approved by the Line Manager."
+        },
+        {
+          "clause": "POL-PROC-r2:3.1",
+          "quote": "Software and cloud services of any value also need Information Security review before the first approval."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-11",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-11",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Information Security",
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1",
+            "POL-PROC-r2:3.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 22,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 22,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 22,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10"
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-005",
+        "title": "Diagram tool licences",
+        "site": "Cairo Head Office",
+        "category": "software",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-05",
+            "amount": 22000
+          },
+          {
+            "type": "approved",
+            "date": "2025-08-11"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-006",
+      "title": "Conveyor bearing, line stopped",
+      "status": "decided",
+      "route": [
+        "Depot Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "LEX-ALX-01:2",
+          "quote": "At the Alexandria Depot, urgent spare parts requests up to and including EGP 100,000 are approved by the Depot Manager alone."
+        },
+        {
+          "clause": "POL-PROC-r2:4.1",
+          "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date. Exceptions signed under an earlier revision continue until their stated end date."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-11",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-11",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-11",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-11",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-12",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-12",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-006",
+        "title": "Conveyor bearing, line stopped",
+        "site": "Alexandria Depot",
+        "category": "spare_parts",
+        "urgent": true,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-11",
+            "amount": 85000
+          },
+          {
+            "type": "approved",
+            "date": "2025-08-12"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-007",
+      "title": "Conveyor bearings, stock",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-11",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-11",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-11",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-11",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-14",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-14",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "urgent is false, rule needs true",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-007",
+        "title": "Conveyor bearings, stock",
+        "site": "Alexandria Depot",
+        "category": "spare_parts",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-11",
+            "amount": 85000
+          },
+          {
+            "type": "approved",
+            "date": "2025-08-14"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-008",
+      "title": "Lift motor, lift stopped",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-18",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-18",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-18",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-18",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-20",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-08-20",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-008",
+        "title": "Lift motor, lift stopped",
+        "site": "Cairo Head Office",
+        "category": "spare_parts",
+        "urgent": true,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-18",
+            "amount": 85000
+          },
+          {
+            "type": "approved",
+            "date": "2025-08-20"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-009",
+      "title": "Window cleaning contract",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "date_basis",
+          "text": "Which date decides the rules: submission, last amendment or approval?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        },
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-20",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-20",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-06-20",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-06-20",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-08",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-08",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-009",
+        "title": "Window cleaning contract",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-20",
+            "amount": 45000
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-08"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-010",
+      "title": "Pest control contract",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "date_basis",
+          "text": "Which date decides the rules: submission, last amendment or approval?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        },
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-18",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 48,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 48,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-18",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 48,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 48,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 48,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 48,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 48,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 48,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 48,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 48,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-10",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 48,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 48,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 48,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-10",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 48,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 48,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 48,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-010",
+        "title": "Pest control contract",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-18",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-03",
+            "amount": 48000
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-10"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-011",
+      "title": "Generator servicing",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.2",
+          "quote": "Requests above EGP 50,000 and up to and including EGP 250,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 140,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 140,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-06-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.1": "value 140,000 is above 50,000",
+            "POL-PROC-r1:2.3": "value 140,000 is not above 250,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-07",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 140,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 140,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 140,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-07",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 140,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 140,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 140,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-21",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 140,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 140,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 140,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-07-21",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 140,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 140,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 140,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 140,000 is above 100,000",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-011",
+        "title": "Generator servicing",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-16",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-07",
+            "amount": 140000
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-21"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-012",
+      "title": "Three replacement laptops",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "memo_authority",
+          "text": "Does the memo change the policy, or is it only advice?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "MEM-2025-09:2",
+          "quote": "With immediate effect and until further notice, IT hardware requests up to and including EGP 75,000 can go ahead on Line Manager approval, without the Department Head step in clause 2.2 of the Procurement Approval Policy."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-06",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-06",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "POL-PROC-r2:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-06",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-06",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "POL-PROC-r2:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-09",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-09",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "POL-PROC-r2:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-012",
+        "title": "Three replacement laptops",
+        "site": "Cairo Head Office",
+        "category": "it_hardware",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-10-06",
+            "amount": 60000
+          },
+          {
+            "type": "approved",
+            "date": "2025-10-09"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-013",
+      "title": "Docking stations",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.1",
+          "quote": "Requests up to and including EGP 30,000 are approved by the Line Manager."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-13",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-13",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-13",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-13",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-14",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-14",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.2": "value 24,000 is not above 30,000",
+            "POL-PROC-r2:2.3": "value 24,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 24,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "replaces clause 2.2, but clause 2.1 applies",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-013",
+        "title": "Docking stations",
+        "site": "Cairo Head Office",
+        "category": "it_hardware",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-10-13",
+            "amount": 24000
+          },
+          {
+            "type": "approved",
+            "date": "2025-10-14"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-014",
+      "title": "Network switches",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-20",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-10-20",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-20",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-10-20",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-27",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-10-27",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-014",
+        "title": "Network switches",
+        "site": "Cairo Head Office",
+        "category": "it_hardware",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-10-20",
+            "amount": 90000
+          },
+          {
+            "type": "approved",
+            "date": "2025-10-27"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-015",
+      "title": "Warehouse tablets",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "date_basis",
+          "text": "Which date decides the rules: submission, last amendment or approval?"
+        },
+        {
+          "question": "memo_authority",
+          "text": "Does the memo change the policy, or is it only advice?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "MEM-2025-09:2",
+          "quote": "With immediate effect and until further notice, IT hardware requests up to and including EGP 75,000 can go ahead on Line Manager approval, without the Department Head step in clause 2.2 of the Procurement Approval Policy."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-28",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-28",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-28",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-28",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-09-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-09-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 60,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "POL-PROC-r2:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r2:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-015",
+        "title": "Warehouse tablets",
+        "site": "Cairo Head Office",
+        "category": "it_hardware",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-28",
+            "amount": 60000
+          },
+          {
+            "type": "approved",
+            "date": "2025-09-16"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-016",
+      "title": "Pump seal kit, pump stopped",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "date_basis",
+          "text": "Which date decides the rules: submission, last amendment or approval?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "LEX-ALX-01:2",
+          "quote": "At the Alexandria Depot, urgent spare parts requests up to and including EGP 100,000 are approved by the Depot Manager alone."
+        },
+        {
+          "clause": "POL-PROC-r2:4.1",
+          "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date. Exceptions signed under an earlier revision continue until their stated end date."
+        },
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-12-29",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-12-29",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-12-29",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-12-29",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Depot Manager"
+          ],
+          "rules_used": [
+            "LEX-ALX-01:2",
+            "POL-PROC-r2:4.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-01-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-01-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 70,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 70,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 70,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "category is \"spare_parts\", rule needs \"it_hardware\"",
+            "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-016",
+        "title": "Pump seal kit, pump stopped",
+        "site": "Alexandria Depot",
+        "category": "spare_parts",
+        "urgent": true,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-12-29",
+            "amount": 70000
+          },
+          {
+            "type": "approved",
+            "date": "2026-01-05"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-017",
+      "title": "Cloud monitoring subscription",
+      "status": "insufficient_information",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "currency_conversion",
+          "text": "The policy sets limits in EGP. Which exchange rate and date apply?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:1.1",
+          "quote": "This policy applies to every purchase request raised at any Karnak Industrial Services site. All limits are total request values in Egyptian pounds (EGP)."
+        }
+      ],
+      "notes": [],
+      "readings": [],
+      "request": {
+        "request_id": "PR-017",
+        "title": "Cloud monitoring subscription",
+        "site": "Cairo Head Office",
+        "category": "software",
+        "urgent": false,
+        "currency": "USD",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-11-03",
+            "amount": 4000
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-018",
+      "title": "Office relocation support",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:5.2",
+          "quote": "If the value of a request increases after final approval, the request is treated as a new request submitted on the date of the increase."
+        },
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "POL-PROC-r3:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 120,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [
+        "Value rose after approval on 2025-08-06. Treated as a new request submitted on 2025-08-25.",
+        "Not yet approved. The approval reading uses the as_of date, 2026-03-31."
+      ],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-25",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-08-25",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-25",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-08-25",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 90,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-03-31",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 90,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-03-31",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 90,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 90,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 90,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 90,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-018",
+        "title": "Office relocation support",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-08-04",
+            "amount": 28000
+          },
+          {
+            "type": "approved",
+            "date": "2025-08-06"
+          },
+          {
+            "type": "amended",
+            "date": "2025-08-25",
+            "amount": 90000
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-019",
+      "title": "Roof inspection and repair",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2025-11-10",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2025-11-10",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-11-10",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-11-10",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-11-17",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2025-11-17",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "value 135,000 is above 100,000",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-019",
+        "title": "Roof inspection and repair",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-11-10",
+            "amount": 135000
+          },
+          {
+            "type": "approved",
+            "date": "2025-11-17"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-020",
+      "title": "Loading bay repairs",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r3:2.3",
+          "quote": "Requests above EGP 120,000 and up to and including EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-09",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-09",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-09",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-09",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-12",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-12",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-020",
+        "title": "Loading bay repairs",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2026-02-09",
+            "amount": 135000
+          },
+          {
+            "type": "approved",
+            "date": "2026-02-12"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-021",
+      "title": "Car park resurfacing",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "date_basis",
+          "text": "Which date decides the rules: submission, last amendment or approval?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "POL-PROC-r3:2.3",
+          "quote": "Requests above EGP 120,000 and up to and including EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2026-01-26",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2026-01-26",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-01-26",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-01-26",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 135,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-05",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-05",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-021",
+        "title": "Car park resurfacing",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2026-01-26",
+            "amount": 135000
+          },
+          {
+            "type": "approved",
+            "date": "2026-02-05"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-022",
+      "title": "Fire alarm maintenance",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r3:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 120,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-19",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-19",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 100,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 100,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 100,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 100,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-022",
+        "title": "Fire alarm maintenance",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2026-02-16",
+            "amount": 100000
+          },
+          {
+            "type": "approved",
+            "date": "2026-02-19"
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-023",
+      "title": "Drainage survey and works",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r3:2.3",
+          "quote": "Requests above EGP 120,000 and up to and including EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+        }
+      ],
+      "notes": [
+        "Not yet approved. The approval reading uses the as_of date, 2026-03-31."
+      ],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2026-03-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2026-03-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-03-16",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-03-16",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-03-31",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-03-31",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.3"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 135,000 is above 30,000",
+            "POL-PROC-r3:2.2": "value 135,000 is above 120,000",
+            "POL-PROC-r3:2.4": "value 135,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "value 135,000 is above 75,000",
+            "POL-PROC-r3:3.1": "category is \"services\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-023",
+        "title": "Drainage survey and works",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2026-03-16",
+            "amount": 135000
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "PR-024",
+      "title": "Two engineering workstations",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "memo_authority",
+          "text": "Does the memo change the policy, or is it only advice?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r3:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 120,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "MEM-2025-09:2",
+          "quote": "With immediate effect and until further notice, IT hardware requests up to and including EGP 75,000 can go ahead on Line Manager approval, without the Department Head step in clause 2.2 of the Procurement Approval Policy."
+        }
+      ],
+      "notes": [],
+      "readings": [
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-23",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "submitted",
+          "date": "2026-02-23",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "POL-PROC-r3:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-23",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2026-02-23",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "POL-PROC-r3:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-25",
+          "memo_authority": "advisory",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "rules_used": [
+            "POL-PROC-r3:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "MEM-2025-09:2": "memo read as advice only",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        },
+        {
+          "date_basis": "approved",
+          "date": "2026-02-25",
+          "memo_authority": "binding",
+          "policy_in_force": "POL-PROC-r3",
+          "route": [
+            "Line Manager"
+          ],
+          "rules_used": [
+            "MEM-2025-09:2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r3:2.1": "value 60,000 is above 30,000",
+            "POL-PROC-r3:2.3": "value 60,000 is not above 120,000",
+            "POL-PROC-r3:2.4": "value 60,000 is not above 500,000",
+            "LEX-ALX-01:2": "ended on 2025-12-31",
+            "POL-PROC-r3:2.2": "replaced by MEM-2025-09:2",
+            "POL-PROC-r3:3.1": "category is \"it_hardware\", rule needs \"software\""
+          }
+        }
+      ],
+      "request": {
+        "request_id": "PR-024",
+        "title": "Two engineering workstations",
+        "site": "Cairo Head Office",
+        "category": "it_hardware",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2026-02-23",
+            "amount": 60000
+          },
+          {
+            "type": "approved",
+            "date": "2026-02-25"
+          }
+        ]
+      }
+    }
+  ]
+}

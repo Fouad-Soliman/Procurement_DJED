@@ -13,7 +13,7 @@ The engine works out the route under every open reading: three dates and two mem
 - If they differ, it is **disputed**. The engine returns each route, the readings that lead to it, and the question a person must settle.
 - If a needed fact is missing, there is **insufficient information**.
 
-Once the team settles a question, they set it in `data/settings.json` and the engine uses only the matching readings.
+Once the team settles a question, they set it in `data/settings.json`, and the engine uses only the matching readings.
 
 Decisions use plain code and no language model, so a run can be reproduced offline. A model could help draft `rules.json` from new documents. A person would review the draft, and the validator would check that each quote matches its document.
 
@@ -63,7 +63,7 @@ Amounts are in EGP. Software always needs Information Security review first.
 
 At baseline, 17 are decided, 6 are disputed and 1 has insufficient information.
 
-## Planned demonstrations
+## Demonstrations
 
 **An assumption that changes the outcome.** Run with `date_basis` set to `submitted`, then `approved`:
 
@@ -78,10 +78,10 @@ At baseline, 17 are decided, 6 are disputed and 1 has insufficient information.
 
 - PR-020 and PR-023 gain the Finance Director.
 - PR-021 goes from decided to disputed, because it was submitted before the edit and approved after it.
-- PR-022 and PR-024 keep their status and routes but cite Revision 3.
-- The other 19 requests do not change at all.
+- PR-018, PR-022 and PR-024 keep their status and routes, with Revision 3 added to or replacing the evidence.
+- The other 18 requests do not change at all.
 
-**A case that challenges the first approach.** PR-011 is the candidate. A simple first version would call a dispute whenever the dates fall under different revisions. PR-011 crosses revisions, yet every reading gives the same route. Build and run that simple version first, so the README reports what it really did.
+**A case that challenged the first approach.** The first version called a dispute whenever the readings relied on different clauses. PR-011 crosses revisions, yet every reading gives the same route. The README reports what happened.
 
 ## Choices made
 
@@ -89,14 +89,14 @@ At baseline, 17 are decided, 6 are disputed and 1 has insufficient information.
 - The route uses the latest value of the request. The date basis only selects the rules.
 - With no amendment, the amendment date is the submission date.
 - With no approval yet, the approval date is `as_of`, 31 March 2026.
-- If the value rises after approval, clause 5.2 restarts the request on that date, so all three date readings use it.
+- If the value rises after approval, clause 5.2 makes it a new request submitted on that date. It has no approval yet, so its approval date is `as_of`.
 - "With immediate effect" in the memo means its issue date.
 - If the memo is binding, it also applies to clause 2.2 of Revision 3. The memo names the clause but not a revision.
 - An exception or memo replaces only the section or clause it names. Information Security review still applies.
 
 ## Decision record
 
-To let a reviewer challenge a decision later, each output should hold:
+To let a reviewer challenge a decision later, each output holds:
 
 - the request history and settings used
 - every reading, with its date, document revision and route
@@ -104,9 +104,11 @@ To let a reviewer challenge a decision later, each output should hold:
 - rules that were considered and rejected, with the reason
 - a hash of the input files, to show if anything has changed since
 
-## Next steps
+## Code
 
-1. Build the simple first version and record its output on PR-011.
-2. Build the engine and test it against `data/expected/`.
-3. Save outputs for the baseline, the two date choices and the policy edit.
-4. Complete the README with real results and one AI suggestion that was independently checked.
+| File | Purpose |
+|---|---|
+| `engine.py` | Loads the inputs and decides requests |
+| `review.py` | Runs the scenarios and writes `outputs/` |
+| `validate_data.py` | Checks the data and labels |
+| `tests/` | Compares the engine with the labels and tests the cases it declines |
