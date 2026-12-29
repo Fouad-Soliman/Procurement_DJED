@@ -3,7 +3,7 @@ rem Installs what the interface needs into .venv, then opens it in the browser.
 setlocal
 cd /d "%~dp0"
 set "VENV_PY=.venv\Scripts\python.exe"
-set "CHECK=import sys; sys.exit(sys.version_info < (3, 10))"
+set "CHECK=import sys; sys.exit(sys.version_info < (3, 11))"
 
 rem Reuse the environment from an earlier run if it still works.
 if not exist "%VENV_PY%" goto find_python
@@ -17,7 +17,7 @@ if not errorlevel 1 goto create
 set "PY=python"
 %PY% -c "%CHECK%" >nul 2>&1
 if not errorlevel 1 goto create
-echo Python 3.10 or later was not found.
+echo Python 3.11 or later was not found.
 echo Install it from https://www.python.org/downloads/ and run this file again.
 goto failed
 
