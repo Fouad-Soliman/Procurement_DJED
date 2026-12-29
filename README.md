@@ -63,6 +63,30 @@ python3 validate_data.py
 
 The team has not settled which date decides the rules, or whether the memo is binding. The engine works out the route under all six combinations: submission, amendment or approval date, with the memo binding or advisory.
 
+![How version 1 decides a request](docs/images/how-it-decides.png)
+
+<details><summary>Diagram source</summary>
+
+```mermaid
+flowchart TD
+    IN["Purchase request<br/>and policy rules"] --> V{"Does every rule quote<br/>its document exactly?"}
+    V -- "no" --> ERR["Stop with an error"]
+    V -- "yes" --> H["Read the history:<br/>latest value and three dates"]
+    H --> T["Work out the route for all 6 combinations<br/>3 dates x memo binding or advisory"]
+    T --> S1["1. Policy in force on that date"] --> S2["2. Value limit"] --> S3["3. Local exception or memo"] --> S4["4. Extra steps, such as<br/>Information Security"]
+    S4 --> C{"Same route<br/>every time?"}
+    C -- "yes" --> D["Decided<br/>one route"]
+    C -- "no" --> P["Disputed<br/>each route, and the question<br/>a person must settle"]
+    H & T -- "not covered by<br/>the documents" --> I["Insufficient information"]
+    D & P & I --> O["Record: exact quotes, every combination,<br/>rejected rules and why, input hashes"]
+    classDef person fill:#dff5e6,stroke:#2f9e5b,color:#123d24
+    classDef code fill:#e2eefc,stroke:#257de0,color:#14233b
+    class P person
+    class H,T,S1,S2,S3,S4 code
+```
+
+</details>
+
 | Result | When | Baseline count |
 |---|---|---|
 | Decided | Every combination gives the same route | 17 |
@@ -72,6 +96,36 @@ The team has not settled which date decides the rules, or whether the memo is bi
 Each record keeps the request history, every combination tried, the clauses quoted word for word, and the reason each other rule was rejected. The output file also holds a hash of every input file. This lets a reviewer challenge a decision later.
 
 [docs/DESIGN.md](docs/DESIGN.md) lists the choices made and describes the data.
+
+![How the data files connect](docs/images/data-files.png)
+
+<details><summary>Diagram source</summary>
+
+```mermaid
+flowchart LR
+    subgraph POL["Policy data"]
+        MD["documents/*.md<br/>text of Revisions 1 and 2,<br/>the exception and the memo"]
+        DJ["documents.json<br/>kind and effective dates"]
+        RU["rules.json<br/>conditions, route and exact quote"]
+    end
+    ED["edits/<br/>Revision 3 text and rules"]
+    subgraph RQ["Requests and settings"]
+        PR["requests.json<br/>24 requests: site, category, urgency,<br/>currency, dated events"]
+        SE["settings.json<br/>open questions and as_of date"]
+    end
+    DJ -- "points to" --> MD
+    RU -- "quotes" --> MD
+    MD & DJ & RU & PR & SE --> E["engine.py"]
+    ED -. "only for the policy edit" .-> E
+    E --> R["review.py"] --> OUT["outputs/<br/>5 scenarios and summary.txt"]
+    X["expected/<br/>handwritten answers"] --> T["Tests and data check only"]
+    classDef code fill:#e2eefc,stroke:#257de0,color:#14233b
+    classDef test fill:#f3f3f3,stroke:#888,color:#333,stroke-dasharray:4 3
+    class E,R code
+    class X,T test
+```
+
+</details>
 
 ## Where it declines to decide
 
