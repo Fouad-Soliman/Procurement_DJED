@@ -59,6 +59,8 @@ Check the input data and labels:
 python3 validate_data.py
 ```
 
+[docs/VERIFICATION.md](docs/VERIFICATION.md) maps each behaviour to the check that covers it, and lists what was not checked.
+
 ## How it decides
 
 The team has not settled which date decides the rules, or whether the memo is binding. The engine works out the route under all six combinations: submission, amendment or approval date, with the memo binding or advisory.
